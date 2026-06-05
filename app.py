@@ -14,8 +14,47 @@ BASE_CSS = r'''
 <style>
 :root{--bg:#f4f6f9;--nav:#1f2937;--primary:#2563eb;--text:#0f172a;--muted:#64748b;--line:#d8dee8;--card:#fff;--soft:#f8fafc;--ok:#16a34a;--warn:#f59e0b;--danger:#dc2626;--shadow:0 10px 28px rgba(15,23,42,.06)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif}.layout{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:var(--nav);color:#fff;padding:28px 18px}.logo{font-size:20px;font-weight:900;line-height:1.35;margin-bottom:28px}.menu{display:grid;gap:8px}.menu a{color:#fff;text-decoration:none;padding:12px 14px;border-radius:10px;font-weight:800}.menu a.active,.menu a:hover{background:#374151}.main{padding:42px 46px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px}h1{margin:0;font-size:30px}h2{margin:0;font-size:20px}.sub{color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.card{padding:18px}.card .num{font-size:28px;font-weight:900;margin-top:6px}.panel{padding:20px;margin-bottom:18px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.buttons,.actions,.tabs{display:flex;gap:8px;flex-wrap:wrap}.btn,button{display:inline-block;border:1px solid #cfd7e3;background:#fff;color:#1f2937;border-radius:10px;padding:9px 13px;text-decoration:none;font-weight:800;font-size:13px;cursor:pointer}.primary{background:var(--primary)!important;color:#fff!important;border-color:var(--primary)!important}.danger{color:#b91c1c;border-color:#fecaca;background:#fff}.ok{color:#166534;border-color:#bbf7d0;background:#f0fdf4}.warn{color:#92400e;border-color:#fed7aa;background:#fffbeb}.table-wrap{overflow:auto;border:1px solid #e5eaf1;border-radius:12px}table{width:100%;border-collapse:collapse;background:#fff;min-width:900px}th,td{padding:11px 10px;border-bottom:1px solid #e5eaf1;text-align:left;font-size:13px;vertical-align:top}th{background:#f8fafc;color:#475569;font-weight:900}.num{text-align:right}.status{display:inline-block;border-radius:999px;padding:4px 9px;font-weight:900;font-size:12px;background:#eef2ff;color:#3730a3}.s加工中{background:#fff7ed;color:#9a3412}.s納品準備{background:#fffbeb;color:#92400e}.s納品済,.s請求済{background:#f0fdf4;color:#166534}.s預り{background:#f1f5f9;color:#334155}.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.form-grid.three{grid-template-columns:repeat(3,1fr)}.field label{display:block;font-size:13px;font-weight:900;margin-bottom:6px;color:#334155}input,select,textarea{width:100%;border:1px solid #cfd7e3;border-radius:10px;padding:10px 11px;font:inherit;background:#fff}textarea{min-height:90px}.wide{grid-column:1/-1}.mail-list{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}.mailrow{display:grid;grid-template-columns:88px 1fr 150px;gap:16px;text-decoration:none;color:var(--text);padding:16px 18px;border-bottom:1px solid #e5eaf1;align-items:start}.mailrow:hover{background:#f8fafc}.badge{display:inline-block;font-size:12px;border-radius:999px;padding:4px 10px;font-weight:900}.received{background:#ecfeff;color:#0e7490;border:1px solid #a5f3fc}.sent{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}.subject{font-size:16px;font-weight:900;margin-bottom:5px}.meta{font-size:13px;color:var(--muted);margin-bottom:7px}.preview{font-size:14px;color:#334155;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.right{text-align:right;font-size:12px;color:#64748b}.pager{display:flex;justify-content:center;gap:8px;margin-top:22px}.pager a,.pager span{padding:9px 13px;border-radius:10px;border:1px solid #cfd7e3;background:#fff;color:#0f172a;text-decoration:none;font-weight:900}.pager .active{background:#2563eb;color:#fff;border-color:#2563eb}.thread{max-width:980px;margin:0 auto}.bubble{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden}.bubble.sent{margin-left:80px}.bubble.received{margin-right:80px}.bubble-head{padding:12px 16px;background:#f8fafc;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}.bubble-body{padding:16px;white-space:pre-wrap;line-height:1.75}.reply{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);margin-top:18px}.login-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}.login-card{width:100%;max-width:420px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow)}
-@media(max-width:900px){.layout{display:block}.side{position:relative;width:auto;padding:16px}.logo{font-size:18px;margin-bottom:12px}.menu{display:flex;overflow:auto;gap:6px}.menu a{white-space:nowrap;padding:9px 11px}.main{padding:24px 16px}h1{font-size:24px}.cards{grid-template-columns:repeat(2,1fr)}.form-grid,.form-grid.three{grid-template-columns:1fr}.mailrow{grid-template-columns:1fr;gap:8px}.right{text-align:left}.bubble.sent,.bubble.received{margin-left:0;margin-right:0}.top{align-items:flex-start;flex-direction:column}.table-wrap table{min-width:760px}}
-@media(max-width:520px){.cards{grid-template-columns:1fr}.btn,button{font-size:13px;padding:9px 11px}.main{padding:20px 12px}.panel{padding:14px}}
+@media(max-width:1200px){
+  body{background:#f4f6f9;}
+  .layout{display:block;min-height:100vh;}
+  .side{position:sticky;top:0;z-index:20;width:auto;padding:12px 12px 10px;background:#1f2937;box-shadow:0 4px 16px rgba(15,23,42,.16);}
+  .logo{font-size:15px;line-height:1.25;margin:0 0 10px 0;white-space:nowrap;}
+  .menu{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding-bottom:3px;}
+  .menu a{white-space:nowrap;padding:9px 11px;font-size:13px;border-radius:999px;margin:0;}
+  .main{padding:18px 12px 32px;}
+  h1{font-size:22px;margin-bottom:14px;}
+  .top{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:14px;}
+  .tabs,.buttons{display:flex;gap:7px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;-webkit-overflow-scrolling:touch;}
+  .tabs .btn,.buttons .btn{white-space:nowrap;}
+  .cards{grid-template-columns:1fr;gap:10px;}
+  .card{padding:16px;border-radius:14px;}
+  .card .value{font-size:30px;}
+  .panel{padding:14px;border-radius:14px;margin-bottom:14px;}
+  .form-grid,.form-grid.three{grid-template-columns:1fr;}
+  .table-wrap table{min-width:760px;}
+  .mail-list{background:transparent;border:0;border-radius:0;box-shadow:none;display:grid;gap:10px;overflow:visible;}
+  .mailrow{display:block;background:#fff;border:1px solid #dbe3ef;border-radius:14px;padding:13px 14px;color:var(--text);box-shadow:0 8px 20px rgba(15,23,42,.06);}
+  .mailrow>div:first-child{margin-bottom:8px;}
+  .subject{font-size:15px;line-height:1.35;margin:0 0 6px 0;}
+  .meta{font-size:11px;line-height:1.45;white-space:normal;word-break:break-word;margin-bottom:8px;}
+  .preview{font-size:13px;line-height:1.55;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .right{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;margin-top:10px;font-size:11px;color:#64748b;}
+  .badge{font-size:11px;padding:3px 9px;}
+  .status{font-size:11px;padding:4px 8px;}
+  .pager{position:sticky;bottom:0;background:rgba(244,246,249,.96);padding:10px 0;margin-top:14px;}
+  .pager a,.pager span{padding:9px 12px;font-size:13px;}
+  .thread{max-width:none;}
+  .bubble.sent,.bubble.received{margin-left:0;margin-right:0;}
+  .bubble-head{display:block;font-size:12px;}
+  .bubble-body{font-size:14px;line-height:1.7;}
+  textarea{min-height:150px;}
+}
+@media(max-width:520px){
+  .main{padding:16px 10px 30px;}
+  .btn,button{font-size:13px;padding:9px 11px;}
+  .panel{padding:13px;}
+  input,select,textarea{font-size:16px;}
+}
 </style>
 '''
 
@@ -108,7 +147,7 @@ def login():
 def logout(): session.clear(); return redirect(url_for('login'))
 
 @app.route('/health')
-def health(): return {'ok': True, 'version': 'single-file-full-v1'}
+def health(): return {'ok': True, 'version': 'single-file-full-v2-mobile-mail'}
 
 @app.route('/dashboard')
 def dashboard():
